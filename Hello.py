@@ -506,3 +506,39 @@ print("Student Age:", new_data["age"])
 
 # Display JSON in readable format
 print(json.dumps(student, indent=4))
+# Python SQLite Database
+
+import sqlite3
+
+# Connect to database
+connection = sqlite3.connect("student.db")
+
+# Create cursor
+cursor = connection.cursor()
+
+# Create table
+cursor.execute("""
+CREATE TABLE IF NOT EXISTS students (
+    id INTEGER PRIMARY KEY,
+    name TEXT,
+    age INTEGER
+)
+""")
+
+# Insert data
+cursor.execute(
+    "INSERT INTO students (name, age) VALUES (?, ?)",
+    ("Vaishnavi", 20)
+)
+
+# Display data
+cursor.execute("SELECT * FROM students")
+
+students = cursor.fetchall()
+
+for student in students:
+    print(student)
+
+# Save and close
+connection.commit()
+connection.close()
