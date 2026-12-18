@@ -209,3 +209,31 @@ print(fruits)
 
 # Count items
 print(len(fruits))
+# Python Dictionary Methods
+
+student = {
+    "name": "Vaishnavi",
+    "age": 20,
+    "course": "Python"
+}
+
+# Display all keys
+print(student.keys())
+
+# Display all values
+print(student.values())
+
+# Display key-value pairs
+print(student.items())
+
+# Add new item
+student["city"] = "India"
+print(student)
+
+# Update value
+student.update({"age": 21})
+print(student)
+
+# Remove item
+student.pop("course")
+print(student)
