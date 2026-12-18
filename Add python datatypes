@@ -1,0 +1,26 @@
+print("Hello, World!")
+print("My name is Vaishnavi")
+print("I am learning Python")
+name = "Vaishnavi"
+age = 20
+course = "Python"
+
+print(name)
+print(age)
+print(course)
+# Python Data Types
+
+name = "Vaishnavi"
+age = 20
+percentage = 85.5
+is_student = True
+
+print(name)
+print(age)
+print(percentage)
+print(is_student)
+
+print(type(name))
+print(type(age))
+print(type(percentage))
+print(type(is_student))
