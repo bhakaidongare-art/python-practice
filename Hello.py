@@ -335,3 +335,28 @@ animals = [Dog(), Cat(), Cow()]
 
 for animal in animals:
     animal.sound()
+# Python Encapsulation
+
+class Student:
+
+    def __init__(self, name, marks):
+        self.name = name
+        self.__marks = marks
+
+    def display(self):
+        print("Student Name:", self.name)
+        print("Student Marks:", self.__marks)
+
+    def update_marks(self, marks):
+        if 0 <= marks <= 100:
+            self.__marks = marks
+        else:
+            print("Invalid marks!")
+
+student1 = Student("Vaishnavi", 85)
+
+student1.display()
+
+student1.update_marks(90)
+
+student1.display()
