@@ -24,3 +24,11 @@ print(type(name))
 print(type(age))
 print(type(percentage))
 print(type(is_student))
+a = 10
+b = 5
+
+print(a + b)
+print(a - b)
+print(a * b)
+print(a / b)
+print(a % b)
