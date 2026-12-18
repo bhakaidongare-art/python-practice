@@ -152,3 +152,23 @@ def multiply(a, b):
 answer = multiply(5, 4)
 
 print("Multiplication is:", answer)
+# Python Strings
+
+name = "Vaishnavi"
+
+print(name)
+
+# Convert to uppercase
+print(name.upper())
+
+# Convert to lowercase
+print(name.lower())
+
+# Find string length
+print(len(name))
+
+# Replace text
+print(name.replace("Vaishnavi", "Student"))
+
+# Access first character
+print(name[0])
