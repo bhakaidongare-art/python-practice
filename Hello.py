@@ -559,3 +559,26 @@ try:
 
 except Exception as error:
     print("Error:", error)
+# Python Virtual Environment and PIP
+
+import sys
+
+# Python Version
+print("Python Version:")
+print(sys.version)
+
+# Python Executable Path
+print("Python Path:")
+print(sys.executable)
+
+# Installed Python Packages
+import subprocess
+
+result = subprocess.run(
+    [sys.executable, "-m", "pip", "--version"],
+    capture_output=True,
+    text=True
+)
+
+print("PIP Version:")
+print(result.stdout)
