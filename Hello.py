@@ -121,3 +121,11 @@ print(student)
 student["age"] = 21
 
 print(student)
+# Python Functions
+
+def greet():
+    print("Hello Vaishnavi!")
+    print("Welcome to Python Programming")
+
+greet()
+greet()
