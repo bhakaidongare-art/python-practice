@@ -437,3 +437,27 @@ fruits = ["apple", "banana", "mango"]
 
 uppercase_fruits = [fruit.upper() for fruit in fruits]
 print("Fruits:", uppercase_fruits)
+# Python Modules and Packages
+
+import math
+import random
+import datetime
+
+# Math Module
+print("Square Root:", math.sqrt(36))
+
+# Random Module
+print("Random Number:", random.randint(1, 10))
+
+# Date and Time Module
+today = datetime.date.today()
+print("Today's Date:", today)
+
+# Package Example
+from collections import Counter
+
+fruits = ["Apple", "Banana", "Apple", "Mango", "Banana", "Apple"]
+
+count = Counter(fruits)
+
+print("Fruit Count:", count)
