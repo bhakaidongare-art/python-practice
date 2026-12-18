@@ -57,3 +57,16 @@ else:
 
 for i in range(1, 6):
     print(i)
+# Python Lists
+
+fruits = ["Apple", "Banana", "Mango", "Orange"]
+
+print(fruits)
+
+print(fruits[0])
+print(fruits[1])
+print(fruits[2])
+
+fruits.append("Grapes")
+
+print(fruits)
