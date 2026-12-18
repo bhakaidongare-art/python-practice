@@ -605,3 +605,27 @@ class TestCalculator(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+# Python NumPy Basics
+
+import numpy as np
+
+# Create an array
+numbers = np.array([10, 20, 30, 40, 50])
+
+print("Array:", numbers)
+
+# Addition
+print("Addition:", numbers + 5)
+
+# Multiplication
+print("Multiplication:", numbers * 2)
+
+# Find sum
+print("Sum:", np.sum(numbers))
+
+# Find average
+print("Average:", np.mean(numbers))
+
+# Find maximum and minimum
+print("Maximum:", np.max(numbers))
+print("Minimum:", np.min(numbers))
