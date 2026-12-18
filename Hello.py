@@ -137,3 +137,18 @@ def student(name, age):
 
 student("Vaishnavi", 20)
 student("Rahul", 21)
+# Python Return Statement
+
+def add(a, b):
+    return a + b
+
+result = add(10, 20)
+
+print("Addition is:", result)
+
+def multiply(a, b):
+    return a * b
+
+answer = multiply(5, 4)
+
+print("Multiplication is:", answer)
