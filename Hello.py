@@ -237,3 +237,23 @@ print(student)
 # Remove item
 student.pop("course")
 print(student)
+# Python Modules
+
+import math
+
+# Square root
+print(math.sqrt(25))
+
+# Power
+print(math.pow(2, 3))
+
+# Find maximum number
+numbers = [10, 20, 30, 40]
+print(max(numbers))
+
+# Find minimum number
+print(min(numbers))
+
+# Generate random number
+import random
+print(random.randint(1, 100))
