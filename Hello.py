@@ -402,3 +402,20 @@ print("Square:", square(5))
 # Even or Odd
 check = lambda x: "Even" if x % 2 == 0 else "Odd"
 print(check(10))
+# Python Map, Filter and Reduce
+
+from functools import reduce
+
+numbers = [1, 2, 3, 4, 5, 6]
+
+# Map - Multiply each number by 2
+result = list(map(lambda x: x * 2, numbers))
+print("Map:", result)
+
+# Filter - Get even numbers
+even = list(filter(lambda x: x % 2 == 0, numbers))
+print("Filter:", even)
+
+# Reduce - Calculate total
+total = reduce(lambda x, y: x + y, numbers)
+print("Reduce:", total)
