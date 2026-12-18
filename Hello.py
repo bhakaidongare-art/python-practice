@@ -419,3 +419,21 @@ print("Filter:", even)
 # Reduce - Calculate total
 total = reduce(lambda x, y: x + y, numbers)
 print("Reduce:", total)
+# Python List Comprehension
+
+# Create a list of numbers
+numbers = [1, 2, 3, 4, 5]
+
+# Square of numbers
+squares = [x * x for x in numbers]
+print("Squares:", squares)
+
+# Even numbers
+even = [x for x in numbers if x % 2 == 0]
+print("Even Numbers:", even)
+
+# Create a list of fruits
+fruits = ["apple", "banana", "mango"]
+
+uppercase_fruits = [fruit.upper() for fruit in fruits]
+print("Fruits:", uppercase_fruits)
