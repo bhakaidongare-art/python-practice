@@ -484,3 +484,25 @@ if result:
 # Replace text
 new_text = re.sub("Vaishnavi", "Student", text)
 print(new_text)
+# Python JSON Handling
+
+import json
+
+# Python Dictionary
+student = {
+    "name": "Vaishnavi",
+    "age": 20,
+    "course": "Python"
+}
+
+# Convert Dictionary into JSON
+json_data = json.dumps(student)
+print("JSON Data:", json_data)
+
+# Convert JSON into Dictionary
+new_data = json.loads(json_data)
+print("Student Name:", new_data["name"])
+print("Student Age:", new_data["age"])
+
+# Display JSON in readable format
+print(json.dumps(student, indent=4))
