@@ -461,3 +461,26 @@ fruits = ["Apple", "Banana", "Apple", "Mango", "Banana", "Apple"]
 count = Counter(fruits)
 
 print("Fruit Count:", count)
+# Python Regular Expressions
+
+import re
+
+text = "My name is Vaishnavi and my age is 20"
+
+# Find digits
+numbers = re.findall(r"\d+", text)
+print("Numbers:", numbers)
+
+# Find words
+words = re.findall(r"[A-Za-z]+", text)
+print("Words:", words)
+
+# Search a word
+result = re.search("Vaishnavi", text)
+
+if result:
+    print("Name found!")
+
+# Replace text
+new_text = re.sub("Vaishnavi", "Student", text)
+print(new_text)
