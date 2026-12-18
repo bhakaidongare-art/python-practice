@@ -303,3 +303,17 @@ class Student:
 student1 = Student("Vaishnavi", 20)
 
 student1.display()
+# Python Inheritance
+
+class Animal:
+    def eat(self):
+        print("Animals can eat")
+
+class Dog(Animal):
+    def bark(self):
+        print("Dog can bark")
+
+dog1 = Dog()
+
+dog1.eat()
+dog1.bark()
