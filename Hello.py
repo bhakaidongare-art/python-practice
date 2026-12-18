@@ -129,3 +129,11 @@ def greet():
 
 greet()
 greet()
+# Function with Parameters
+
+def student(name, age):
+    print("My name is", name)
+    print("My age is", age)
+
+student("Vaishnavi", 20)
+student("Rahul", 21)
