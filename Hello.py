@@ -81,3 +81,19 @@ print(colors[1])
 print(colors[2])
 
 print(len(colors))
+# Python Sets
+
+fruits = {"Apple", "Banana", "Mango", "Orange"}
+
+print(fruits)
+
+# Add new item
+fruits.add("Grapes")
+print(fruits)
+
+# Remove item
+fruits.remove("Banana")
+print(fruits)
+
+# Find total items
+print(len(fruits))
