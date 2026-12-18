@@ -26,7 +26,13 @@ print(type(percentage))
 print(type(is_student))
 a = 10
 b = 5
+# Python While Loop
 
+i = 1
+
+while i <= 5:
+    print(i)
+    i += 1
 print(a + b)
 print(a - b)
 print(a * b)
