@@ -70,3 +70,14 @@ print(fruits[2])
 fruits.append("Grapes")
 
 print(fruits)
+# Python Tuples
+
+colors = ("Red", "Blue", "Green", "Yellow")
+
+print(colors)
+
+print(colors[0])
+print(colors[1])
+print(colors[2])
+
+print(len(colors))
