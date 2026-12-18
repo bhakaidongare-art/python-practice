@@ -542,3 +542,20 @@ for student in students:
 # Save and close
 connection.commit()
 connection.close()
+# Python API Requests
+
+import urllib.request
+import json
+
+url = "https://jsonplaceholder.typicode.com/users/1"
+
+try:
+    with urllib.request.urlopen(url) as response:
+        data = json.loads(response.read().decode())
+
+    print("User Name:", data["name"])
+    print("Email:", data["email"])
+    print("City:", data["address"]["city"])
+
+except Exception as error:
+    print("Error:", error)
