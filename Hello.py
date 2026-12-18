@@ -360,3 +360,28 @@ student1.display()
 student1.update_marks(90)
 
 student1.display()
+# Python Abstraction
+
+from abc import ABC, abstractmethod
+
+class Vehicle(ABC):
+
+    @abstractmethod
+    def start(self):
+        pass
+
+class Car(Vehicle):
+
+    def start(self):
+        print("Car is starting")
+
+class Bike(Vehicle):
+
+    def start(self):
+        print("Bike is starting")
+
+car = Car()
+bike = Bike()
+
+car.start()
+bike.start()
