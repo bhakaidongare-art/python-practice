@@ -582,3 +582,26 @@ result = subprocess.run(
 
 print("PIP Version:")
 print(result.stdout)
+# Python Unit Testing
+
+import unittest
+
+def add(a, b):
+    return a + b
+
+def multiply(a, b):
+    return a * b
+
+class TestCalculator(unittest.TestCase):
+
+    def test_addition(self):
+        self.assertEqual(add(10, 20), 30)
+
+    def test_multiplication(self):
+        self.assertEqual(multiply(5, 4), 20)
+
+    def test_zero(self):
+        self.assertEqual(add(0, 5), 5)
+
+if __name__ == "__main__":
+    unittest.main()
