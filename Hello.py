@@ -187,3 +187,25 @@ print(name[:9])
 print(name[-7:])
 
 print(name[::-1])
+# Python List Methods
+
+fruits = ["Apple", "Banana", "Mango"]
+
+# Add item
+fruits.append("Orange")
+print(fruits)
+
+# Insert item
+fruits.insert(1, "Grapes")
+print(fruits)
+
+# Remove item
+fruits.remove("Banana")
+print(fruits)
+
+# Sort list
+fruits.sort()
+print(fruits)
+
+# Count items
+print(len(fruits))
