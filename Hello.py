@@ -97,3 +97,27 @@ print(fruits)
 
 # Find total items
 print(len(fruits))
+# Python Dictionaries
+
+student = {
+    "name": "Vaishnavi",
+    "age": 20,
+    "course": "Python",
+    "city": "Maharashtra"
+}
+
+print(student)
+
+# Access values
+print(student["name"])
+print(student["age"])
+
+# Add new item
+student["college"] = "My College"
+
+print(student)
+
+# Update value
+student["age"] = 21
+
+print(student)
