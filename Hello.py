@@ -287,3 +287,19 @@ with open("student.txt", "r") as file:
     content = file.read()
 
 print(content)
+# Python OOP - Class and Object
+
+class Student:
+
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def display(self):
+        print("Student Name:", self.name)
+        print("Student Age:", self.age)
+
+
+student1 = Student("Vaishnavi", 20)
+
+student1.display()
