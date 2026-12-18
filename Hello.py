@@ -39,3 +39,11 @@ age = input("Enter your age: ")
 
 print("My name is", name)
 print("My age is", age)
+# Python If-Else
+
+age = 18
+
+if age >= 18:
+    print("You are eligible to vote")
+else:
+    print("You are not eligible to vote")
