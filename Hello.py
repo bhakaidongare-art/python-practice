@@ -172,3 +172,18 @@ print(name.replace("Vaishnavi", "Student"))
 
 # Access first character
 print(name[0])
+# Python String Slicing
+
+name = "Vaishnavi Dongare"
+
+print(name[0:5])
+
+print(name[0:9])
+
+print(name[10:])
+
+print(name[:9])
+
+print(name[-7:])
+
+print(name[::-1])
